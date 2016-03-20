@@ -1,4 +1,4 @@
-#Como bajar las cosas    
+#Como crear la mv de linux 
 
 * Primero tienen que bajar el virtualbox para crear la maquina virtual, lo bajan de [acá](http://download.virtualbox.org/virtualbox/5.0.16/VirtualBox-5.0.16-105871-Win.exe)    
 
