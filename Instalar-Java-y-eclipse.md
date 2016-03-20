@@ -13,4 +13,6 @@
 y lo prueban poniendo `mvn -v` si les da la version de java y noseque esta bien.    
 * Lo ultimo para instalar es git, lo bajan poniendo `sudo apt-get install git`    
 
+* Despues de todo eso fijense [esta pagina](http://uqbar-wiki.org/index.php?title=Configuraciones_generales_para_cualquier_Eclipse) que les dice las configuraciones basicas para eclipse, si no les aparece alguna no hay drama, es porque todavia no instalaron eso. 
+
 Si llegaron hasta aca y les anda todo maasomenos tienen todo lo que necesitan por lo menos para empezar el tp, fijense donde puse como bajar el tp para bajarselo.
