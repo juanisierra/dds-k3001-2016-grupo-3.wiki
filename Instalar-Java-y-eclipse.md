@@ -4,3 +4,13 @@
     `sudo add-apt-repository ppa:webupd8team/java`    
     `sudo apt-get update`       
     `sudo apt-get install oracle-java8-installer`    
+    `sudo update-java-alternatives -s java-8-oracle`     
+* Si lo lograron, al escribir `java -version` deberia mostrarles la version que tienen.
+* El eclipse se lo bajan de [acá](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/mars/2/eclipse-java-mars-2-linux-gtk.tar.gz&mirror_id=1) y una vez que lo tienen lo descomprimen en cualquier carpeta y ya lo tienen instalado.    
+
+* Les falta bajarse el maven, que lo hacen en una consola escribiendo    
+`sudo apt-get mvn`    
+y lo prueban poniendo `mvn -v` si les da la version de java y noseque esta bien.    
+* Lo ultimo para instalar es git, lo bajan poniendo `sudo apt-get install git`    
+
+Si llegaron hasta aca y les anda todo maasomenos tienen todo lo que necesitan por lo menos para empezar el tp, fijense donde puse como bajar el tp para bajarselo.
