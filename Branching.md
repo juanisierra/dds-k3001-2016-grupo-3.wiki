@@ -12,4 +12,4 @@ Para subir el tp al repo, vamos a crear distintas branches o ramas, la idea es q
 
 * Una vez que tienen todo el tp metido ahi, abren eclipse y en workspace eligen el que habian usado para bajar el tp al principio, seguramente sea la carpeta workspace adentro de su carpeta de usuario. Si al elegir esa les aparece el tp1 importado entonces es esa, para estar seguros corran los tests aver si todo les anda bien en el proyecto.
 
-* Cuando ya hicieron eso, les falta subir la branch a github, para eso desde la consola ponen `git push origin suNombreDeBranch` y deberia subirse, para ver si esta bien entran en github y se fijan en donde dice ramas, o branches, si aparece la suya con el codigo que subieron.
+* Cuando ya hicieron eso, les falta subir la branch a github, primero agregan sus cambios a git haciendo `git add .` luego hacen el commit con mensaje `git commit -m "Mensaje del commit, lo que quieran poner"` y por ultimo lo suben haciendo `git push origin suNombreDeBranch` y deberia subirse, para ver si esta bien entran en github y se fijan en donde dice ramas, o branches, y deberia aparecer la suya con el codigo que subieron.
