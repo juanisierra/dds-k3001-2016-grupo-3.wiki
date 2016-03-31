@@ -129,9 +129,16 @@ Ver los tags que se han creado
 
 	git tag
 
+------------------------------------------------
+NOTA:	
+En lugar de hacer: 
 
-NOTA:
-En lugar de hacer un: git add .  y un: git commit -m "msj"  se puede usar el comando
-git add -a -m "msj"
+	git add .
+	git commit -m "msj"  
+
+se puede usar el comando:
+
+	git add -a -m "msj"
+
 que hace todo en uno, si uno agrega un archivo previamente inexistente, no va a entrar al commit,
 si en cambio, se modifico un archivo previamente existente, si entra.
