@@ -54,9 +54,12 @@ Pisar lo que sea que modificaste y escribir lo que esta en el repositorio (Usar 
 
 Borrar un archivo del repositorio
 
-	git rm <archivo a eliminar> -> Se elimina de tu repositorio local 
-	git comit -m "msj"
-	git push                    -> Se elimino del repositorio global
+Borrar un archivo del repositorio
+
+	git rm <archivo a eliminar>    || -> Se elimina de tu repositorio local, y pone en el staging index que se borre del repositorio remoto
+	git rm -r <carpeta a eliminar> || -> Elimina la carpeta y todos los archivos que contenga
+	git commit -m "msj"
+	git push                          -> Se elimino del repositorio
 
 
 Borrar archivo del staging index
